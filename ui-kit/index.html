@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>UI Kit - Sistema de Rescates</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ENCABEZADO -->
+    <header class="header">
+        <h1>UI Kit - Sistema de Gestión de Rescates</h1>
+        <p>Biblioteca de componentes reutilizables</p>
+    </header>
+
+    <main class="container">
+
+        <!-- SECCION 1: BOTONES -->
+        <section class="section">
+
+            <h2>1. Botones</h2>
+
+            <div class="button-group">
+
+                <button class="btn btn-primary">
+                    Registrar rescate
+                </button>
+
+                <button class="btn btn-secondary">
+                    Consultar casos
+                </button>
+
+                <button class="btn btn-danger">
+                    Eliminar registro
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- SECCION 2: FORMULARIOS -->
+        <section class="section">
+
+            <h2>2. Formularios</h2>
+
+            <form action="#" method="get">
+
+                <div class="form-group">
+
+                    <label for="animal">
+                        Nombre del animal:
+                    </label>
+
+                    <input
+                        type="text"
+                        id="animal"
+                        placeholder="Ingrese el nombre"
+                    >
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="estado">
+                        Estado del rescate:
+                    </label>
+
+                    <select id="estado">
+
+                        <option value="">
+                            Seleccione un estado
+                        </option>
+
+                        <option>En proceso</option>
+                        <option>Rescatado</option>
+                        <option>Adoptado</option>
+
+                    </select>
+
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Guardar información
+                </button>
+
+            </form>
+
+        </section>
+
+        <!-- SECCION 3: TARJETAS -->
+        <section class="section">
+
+            <h2>3. Tarjetas de animales</h2>
+
+            <div class="card-grid">
+
+                <article class="card">
+
+                    <h3>Max</h3>
+
+                    <p><strong>Especie:</strong> Perro</p>
+                    <p><strong>Edad:</strong> 2 años</p>
+                    <p><strong>Estado:</strong> En recuperación</p>
+
+                    <span class="badge badge-high">
+                        Urgencia alta
+                    </span>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Luna</h3>
+
+                    <p><strong>Especie:</strong> Gato</p>
+                    <p><strong>Edad:</strong> 1 año</p>
+                    <p><strong>Estado:</strong> En observación</p>
+
+                    <span class="badge badge-medium">
+                        Urgencia media
+                    </span>
+
+                </article>
+
+                <article class="card">
+
+                    <h3>Rocky</h3>
+
+                    <p><strong>Especie:</strong> Perro</p>
+                    <p><strong>Edad:</strong> 3 años</p>
+                    <p><strong>Estado:</strong> Disponible para adopción</p>
+
+                    <span class="badge badge-low">
+                        Urgencia baja
+                    </span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+        <!-- SECCION 4: BADGES -->
+        <section class="section">
+
+            <h2>4. Badges y alertas</h2>
+
+            <span class="badge badge-high">Alta</span>
+
+            <span class="badge badge-medium">Media</span>
+
+            <span class="badge badge-low">Baja</span>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

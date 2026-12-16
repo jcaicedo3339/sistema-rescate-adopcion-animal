@@ -178,3 +178,105 @@ footer {
         padding: 7px;
     }
 }
+
+/* =================================
+   DISEÑO RESPONSIVO - NUEVA ACTIVIDAD
+================================= */
+
+/* CONTENEDOR GENERAL */
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+/* GRID PARA LAS TARJETAS */
+
+.resumen-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.resumen-grid article {
+    margin-top: 0;
+}
+
+/* FLEXBOX PARA NAVEGACION */
+
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+/* FORMULARIOS */
+
+form {
+    width: 100%;
+    max-width: 750px;
+    margin: 20px auto;
+}
+
+/* TABLA RESPONSIVA */
+
+.tabla-contenedor {
+    width: 100%;
+    overflow-x: auto;
+}
+
+/* TABLETS */
+
+@media screen and (max-width: 768px) {
+
+    .resumen-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    main {
+        width: 95%;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+}
+
+/* CELULARES */
+
+@media screen and (max-width: 480px) {
+
+    .resumen-grid {
+        grid-template-columns: 1fr;
+    }
+
+    nav {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+        margin: 5px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+
+    table {
+        min-width: 550px;
+    }
+
+    th, td {
+        padding: 8px;
+    }
+
+}

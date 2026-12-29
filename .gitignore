@@ -1,0 +1,16 @@
+node_modules/
+**/node_modules/
+.env
+**/.env
+backend-env-respaldo.txt
+npm-debug.log*
+# Copias y respaldos locales
+/backend/backend/
+/_respaldo_limpieza/
+/backend-env-respaldo.txt
+# Archivos auxiliares locales de Postman
+/.postman/
+/postman/
+
+# Proyecto de ejemplo de MongoDB Atlas
+/backend/atlas_starter_nodejs/
